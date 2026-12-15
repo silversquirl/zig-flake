@@ -324,4 +324,40 @@
       tarball = "https://builds.zigtools.org/zls-x86_64-linux-0.16.1.tar.xz";
     };
   }
+  {
+    _date = "2026-12-15";
+    _version = "0.17.1";
+    aarch64-darwin = {
+      shasum = "0ffc17bb6192f510f44d0b3a9422928fce3845cf9160f9a4030bf1ddcc8fb459";
+      tarball = "https://builds.zigtools.org/zls-aarch64-macos-0.17.1.tar.xz";
+    };
+    aarch64-linux = {
+      shasum = "b3db1b59665c43843dd903c8212c325e140892cb61c474b36745e41129ed5ccc";
+      tarball = "https://builds.zigtools.org/zls-aarch64-linux-0.17.1.tar.xz";
+    };
+    armv7l-linux = {
+      shasum = "1c3e0398e131c8bd6dc0642a8369fc2574443584db05d6815949437070b94e4f";
+      tarball = "https://builds.zigtools.org/zls-arm-linux-0.17.1.tar.xz";
+    };
+    i686-linux = {
+      shasum = "37897e9e660cb4b9cbb8a9295d785707949b151f7caa6c893784097628f4e87d";
+      tarball = "https://builds.zigtools.org/zls-x86-linux-0.17.1.tar.xz";
+    };
+    powerpc64le-linux = {
+      shasum = "3fb6830c49904e2ee7411b86b106f92bebc390d523ded2b54a00b4997b75cf30";
+      tarball = "https://builds.zigtools.org/zls-powerpc64le-linux-0.17.1.tar.xz";
+    };
+    riscv64-linux = {
+      shasum = "36029c9c880f0b6e6b3eaac6fad8ab04f48b8d4807b41c0e730bc4c9f48b36d1";
+      tarball = "https://builds.zigtools.org/zls-riscv64-linux-0.17.1.tar.xz";
+    };
+    x86_64-darwin = {
+      shasum = "66e6112111b96595c99798560afae25850eaaa0a8537535446c568e6303940ff";
+      tarball = "https://builds.zigtools.org/zls-x86_64-macos-0.17.1.tar.xz";
+    };
+    x86_64-linux = {
+      shasum = "ea33f60cf1dc01bffd8c3894ebbef1979268b4e3377851fa1beb5366d369c183";
+      tarball = "https://builds.zigtools.org/zls-x86_64-linux-0.17.1.tar.xz";
+    };
+  }
 ]
