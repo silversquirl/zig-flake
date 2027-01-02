@@ -21948,7 +21948,7 @@
   }
   {
     _date = "2027-01-01";
-    _version = "0.18.0-dev.2087+e861c5192";
+    _version = "0.18.0-dev.2093+9608999b2";
     _zls = {
       _date = "2026-12-16";
       _version = "0.18.0-dev.79+ceb8d3f6";
@@ -21982,44 +21982,44 @@
       };
     };
     aarch64-darwin = {
-      filename = "zig-aarch64-macos-0.18.0-dev.2087+e861c5192.tar.xz";
-      shasum = "abbf008d7cc523a48c3c3caa74fb7a0610ce58aec57a7ba6a46da7da16eeafb1";
+      filename = "zig-aarch64-macos-0.18.0-dev.2093+9608999b2.tar.xz";
+      shasum = "144d77088ac2f7353678fa443dda534a6190516aea5d3248bb8f5c9765b3dfac";
     };
     aarch64-linux = {
-      filename = "zig-aarch64-linux-0.18.0-dev.2087+e861c5192.tar.xz";
-      shasum = "e3fa2c8b5dccd6654c1b228941bfa76c41949f40f020658718d82a961a056577";
+      filename = "zig-aarch64-linux-0.18.0-dev.2093+9608999b2.tar.xz";
+      shasum = "d054d5e69a99303076eeea1951317b1463c3a4e3bcd20f3c0af0563f6b33293d";
     };
     armv7l-linux = {
-      filename = "zig-arm-linux-0.18.0-dev.2087+e861c5192.tar.xz";
-      shasum = "a5b4b9ac94ec775c91206d1138b8cd419f476d056561f4660a1b1c29c785ec73";
+      filename = "zig-arm-linux-0.18.0-dev.2093+9608999b2.tar.xz";
+      shasum = "f449b578f25c0bfa84806681deade591596e278c3a8830ea6b2c0cf783c34b1c";
     };
     i686-linux = {
-      filename = "zig-x86-linux-0.18.0-dev.2087+e861c5192.tar.xz";
-      shasum = "d3cf907f26691198ee3eee4dcc9ccb29f44eadbb1cb99b799938e62ed9c864f9";
+      filename = "zig-x86-linux-0.18.0-dev.2093+9608999b2.tar.xz";
+      shasum = "d5fd3bc7f383c803ec6b8b530712e8a9fbb302ac4da3d085486893730b23b49a";
     };
     powerpc64le-linux = {
-      filename = "zig-powerpc64le-linux-0.18.0-dev.2087+e861c5192.tar.xz";
-      shasum = "029535df026188a3f88be77f1d89948233aef5597831449bf30c4c79ee9d469e";
+      filename = "zig-powerpc64le-linux-0.18.0-dev.2093+9608999b2.tar.xz";
+      shasum = "0bab53ca223201e32363200d6254e45ab44d2bc6e459d53068f5a19af9d51628";
     };
     riscv64-linux = {
-      filename = "zig-riscv64-linux-0.18.0-dev.2087+e861c5192.tar.xz";
-      shasum = "8e71bb3a2d3ae9d1261d4ed2b444f6ad9d4b53e026878406916c7c341d205bbe";
+      filename = "zig-riscv64-linux-0.18.0-dev.2093+9608999b2.tar.xz";
+      shasum = "396f3e46f53b16420fe73ec1ba9a7a7c0a608d5415e7b1470a0cd4905a545556";
     };
     src = {
-      filename = "zig-0.18.0-dev.2087+e861c5192.tar.xz";
-      shasum = "af4f312ecfce0bf59465a61911aa6f70f515075f31b27b36019d5e06e1852cf3";
+      filename = "zig-0.18.0-dev.2093+9608999b2.tar.xz";
+      shasum = "fb25e44856893bfcceea26de91cb5301deedb5b8299b919a26bcf6e5fb249830";
     };
     x86_64-darwin = {
-      filename = "zig-x86_64-macos-0.18.0-dev.2087+e861c5192.tar.xz";
-      shasum = "b5ce79ca217539a0413e2c66697e96d8f8e5089c338f8b82037beba33c77246f";
+      filename = "zig-x86_64-macos-0.18.0-dev.2093+9608999b2.tar.xz";
+      shasum = "db4d3af925b9d9f80eab3840e6b7cc22ca7f1de91013c5817b8abd02c83d7da8";
     };
     x86_64-freebsd = {
-      filename = "zig-x86_64-freebsd-0.18.0-dev.2087+e861c5192.tar.xz";
-      shasum = "6e3fbdd1b8ffccdf45d91eceb3af123d05f24ac0ac1adfdebbde24104f4353dd";
+      filename = "zig-x86_64-freebsd-0.18.0-dev.2093+9608999b2.tar.xz";
+      shasum = "4b87aa088b4d401ff4f3630761582f5b2969da0a15690242ffe2d426edb266b8";
     };
     x86_64-linux = {
-      filename = "zig-x86_64-linux-0.18.0-dev.2087+e861c5192.tar.xz";
-      shasum = "92f7f3937e4b586fc490dd806ae302de2ab3c05955a81b9ffbc3bf275896eef0";
+      filename = "zig-x86_64-linux-0.18.0-dev.2093+9608999b2.tar.xz";
+      shasum = "62b2d1eb5bde92f18e5712061c5716e323dde1eb595c664d47773742a1886a83";
     };
   }
 ]
